@@ -1,0 +1,234 @@
+/* Ajustes de composição conforme a referência. Cores e mídias preservadas. */
+
+/* Sem a seção Benchmark, o recuo móvel antigo sobrepunha o hero. */
+.elementor-element-29bdab80 { margin-top: 0; }
+
+/* Recursos: grade de quatro cartões retangulares, com ícone junto ao título. */
+.elementor-element-508c98c > .e-con-inner { align-items: center; }
+.elementor-element-5f8a3a10 { align-self: center; text-align: center; z-index: 2; }
+.elementor-element-68a7d648 { align-items: center; width: 100%; }
+.elementor-element-7c5c96e8 { width: min(700px, 100%); margin: -100px 0 -200px; }
+.elementor-element-7c5c96e8 video { width: 100%; }
+.elementor-element-7505a658 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  align-items: stretch;
+  z-index: 2;
+}
+.elementor-element-7505a658 > .e-con {
+  width: 100%;
+  min-width: 0;
+  min-height: 350px;
+  border-radius: 20px;
+  padding: 40px;
+  gap: 20px;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+.elementor-element-7505a658 > .e-con > .e-con {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  width: 100%;
+}
+.elementor-element-7505a658 .imgg { flex: 0 0 60px; width: 60px; }
+.elementor-element-7505a658 .imgg img { width: 60px; height: 60px; object-fit: contain; }
+.elementor-element-7505a658 .e-con > .elementor-widget-heading {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  text-align: left;
+}
+.elementor-element-7505a658 .elementor-widget-heading > .elementor-widget-container {
+  text-align: left;
+  font-size: 28px;
+  line-height: 1.25;
+}
+.elementor-element-7505a658 .elementor-widget-text-editor {
+  width: 100%;
+  flex: 1 0 auto;
+}
+.elementor-element-7505a658 .elementor-widget-text-editor > .elementor-widget-container {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.elementor-element-7505a658 .elementor-widget-button { align-self: flex-start; }
+
+/* Planos: colunas retas, faixa dentro do cartão e CTAs na mesma linha. */
+.elementor-element-6826f383 {
+  margin: 0;
+  min-height: 0;
+  padding-block: 90px;
+  scroll-margin-top: 24px;
+}
+.elementor-element-6826f383 > .e-con-inner { align-items: center; }
+.elementor-element-37aa6f40,
+.elementor-element-49dffe43 { text-align: center; align-self: center; }
+.elementor-element-44ccafac {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.elementor-element-44ccafac > .e-con {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 100px 40px 40px;
+  gap: 24px;
+  align-self: stretch;
+  align-items: stretch;
+  left: auto !important;
+  right: auto !important;
+  rotate: none !important;
+  translate: none !important;
+  transform: none !important;
+}
+.elementor-element-30ed962d {
+  position: absolute;
+  inset: 0 0 auto;
+  transform: none;
+  translate: none;
+  width: 100%;
+  max-width: 100%;
+  min-height: 54px;
+  margin: 0;
+  padding: 15px 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px 28px 0 0;
+}
+.elementor-element-30ed962d > .elementor-widget { width: 100%; margin: 0; }
+.elementor-element-30ed962d .elementor-widget-container { text-align: center; }
+.elementor-element-151b83bd {
+  min-height: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+}
+.elementor-element-3974a572 { min-height: 40px; }
+.elementor-element-27427ae,
+.elementor-element-6315bd29 { width: 100%; margin: 0; }
+.elementor-element-27427ae > .elementor-widget-container,
+.elementor-element-6315bd29 > .elementor-widget-container {
+  font-size: clamp(38px, 4vw, 64px);
+  line-height: 1.2;
+  text-align: center;
+}
+.elementor-element-44ccafac .price { font-size: 20px; white-space: nowrap; }
+.elementor-element-561df07f,
+.elementor-element-3d7e1f47 { width: 100%; min-height: 54px; margin: 0; }
+.elementor-element-44ccafac .elementor-widget-icon-list { width: 100%; margin: 0; }
+.elementor-element-44ccafac .elementor-icon-list-item { min-width: 0; }
+.elementor-element-44ccafac .elementor-icon-list-text { min-width: 0; }
+.elementor-element-44ccafac .elementor-widget-button { margin-top: auto; padding-top: 16px; width: 100%; }
+.elementor-element-44ccafac .elementor-button { width: 100%; }
+
+/* Espaçamentos das seções posteriores: sem alturas ou recuos artificiais. */
+.elementor-element-7505a658 .imgg {
+  width: 60px !important;
+  height: 60px;
+  padding: 0;
+  border-radius: 50%;
+  flex: 0 0 60px;
+}
+.elementor-element-7505a658 .imgg > .elementor-widget-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.elementor-element-7505a658 .imgg img { width: 28px; height: 28px; }
+.elementor-element-3974a572,
+.elementor-element-151b83bd { height: 86px; min-height: 86px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+.elementor-element-151b83bd { flex-direction: column; gap: 8px; }
+.elementor-element-1de41bf9 > .elementor-widget-container { font-size: 14px; line-height: 1.3; }
+.elementor-element-5fbaef71 { min-height: 0; padding-block: 90px; }
+.elementor-element-715a3fe3 { min-height: 0; padding-block: 90px; }
+.elementor-element-18907b75 { min-height: 0; padding-block: 100px; }
+.elementor-element-18907b75 > .e-con-inner { align-items: flex-start; }
+.elementor-element-36e187e > .e-con { min-width: 0; }
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .elementor-element-7505a658 > .e-con { padding: 28px; }
+  .elementor-element-7505a658 .elementor-widget-heading > .elementor-widget-container { font-size: 22px; }
+  .elementor-element-7505a658 .imgg { flex-basis: 48px; width: 48px !important; height: 48px; }
+  .elementor-element-7505a658 .imgg img { width: 24px; height: 24px; }
+  .elementor-element-44ccafac > .e-con { padding: 100px 24px 30px; }
+}
+@media (max-width: 767px) {
+  /* A direção desktop tinha maior especificidade que a regra móvel genérica. */
+  .elementor-element-18907b75 > .e-con-inner {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 32px;
+    width: 100%;
+  }
+  .elementor-element-18907b75 > .e-con-inner > .e-con {
+    width: 100%;
+    max-width: 100%;
+    flex: 0 0 auto;
+    margin: 0;
+  }
+  .elementor-element-18907b75 .elementor-widget { width: 100%; max-width: 100%; }
+  .elementor-element-2ee12fa8 > .elementor-widget-container { font-size: 36px; line-height: 1.15; }
+  .elementor-element-18907b75 .e-n-accordion-item { padding: 18px; }
+  .elementor-element-18907b75 .e-n-accordion-item-title { font-size: 16px; overflow-wrap: normal; gap: 16px; padding: 4px; }
+  .elementor-element-18907b75 .e-n-accordion-item-title::after { flex: 0 0 16px; text-align: center; }
+  .elementor-element-4db6588b { padding: 36px 20px; }
+  .elementor-element-4db6588b > .e-con-inner {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+  .elementor-element-4db6588b .elementor-element-76015ce4 {
+    width: 212px;
+    max-width: 100%;
+    align-self: center;
+    margin: 0;
+  }
+  .elementor-element-4db6588b .elementor-element-76015ce4 img { width: 100%; height: auto; }
+  .elementor-element-4db6588b .elementor-element-31367473 {
+    width: 100%;
+    max-width: 100%;
+    align-self: center;
+    margin: 0;
+  }
+  .elementor-element-31367473 > .elementor-widget-container { text-align: center; font-size: 16px; }
+  .elementor-element-508c98c { padding-block: 70px; }
+  .elementor-element-7c5c96e8 { width: min(520px, 100%); margin: -70px 0 -110px; }
+  .elementor-element-7505a658 { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .elementor-element-7505a658 > .e-con { padding: 26px; min-height: 0; border-radius: 20px; }
+  .elementor-element-7505a658 > .e-con > .e-con { flex-wrap: nowrap; gap: 14px; }
+  .elementor-element-7505a658 .imgg { flex: 0 0 44px; width: 44px !important; height: 44px; }
+  .elementor-element-7505a658 .imgg img { width: 22px; height: 22px; }
+  .elementor-element-7505a658 .elementor-widget-heading > .elementor-widget-container { font-size: 22px; }
+  .elementor-element-7505a658 .elementor-widget-text-editor > .elementor-widget-container { font-size: 16px; }
+  .elementor-element-44ccafac { grid-template-columns: minmax(0, 1fr); }
+  .elementor-element-44ccafac > .e-con { padding: 32px 24px; }
+  .elementor-element-44ccafac > .elementor-element-1034ecf0 { padding-top: 90px; }
+  .elementor-element-151b83bd { margin: 0; }
+  .elementor-element-30ed962d { width: 100%; margin: 0; padding: 15px; }
+  .elementor-element-27427ae > .elementor-widget-container,
+  .elementor-element-6315bd29 > .elementor-widget-container { font-size: 42px; }
+  .elementor-element-5fbaef71,
+  .elementor-element-6826f383,
+  .elementor-element-715a3fe3,
+  .elementor-element-18907b75 { min-height: 0; padding-block: 60px; }
+}

@@ -1,0 +1,25 @@
+SWIPE ROI — HTML, CSS E JAVASCRIPT
+
+Abra index.html ou acesse http://127.0.0.1:8765 enquanto o servidor estiver ativo.
+Mantenha index.html, styles.css, script.js e a pasta assets juntos.
+
+Revisão: mídias recuperadas do teste.zip e dos endereços presentes nos backups.
+As imagens e os dois vídeos utilizados estão na pasta assets.
+Corrigidos containers, classes CSS, alinhamentos, largura de imagens, planos,
+tabela responsiva e FAQ. Testados visualmente o início da página e o FAQ;
+verificados o início em 390 px, abertura do FAQ e carregamento dos dois vídeos.
+
+Arquivos indisponíveis no material de origem:
+- nova444.png: tabela móvel substituída pela tabela HTML com rolagem horizontal.
+- 11.png: brilho decorativo omitido.
+- placeholder.png e placeholder-1.png: pôsteres removidos; vídeos locais carregam diretamente.
+O elemento cop.png duplicava a moldura do texto animado; foi retirado da exibição.
+
+Textos e links comerciais originais foram preservados, incluindo referências
+antigas a copy.pocket e divergências nos nomes e preços dos planos.
+
+Revisão de layout conforme lp.thecopypocket.com: layout.css contém a grade de
+recursos com raio de 20px, ícones circulares, planos sem inclinação, faixa de
+desconto contida e espaçamentos ajustados. Cores e mídias foram preservadas.
+Verificado em desktop (1440px) e celular (390px). Mantenha layout.css junto
+aos demais arquivos.
