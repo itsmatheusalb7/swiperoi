@@ -72,10 +72,28 @@ steps.forEach(step => {
   });
 })();
 
-document.querySelectorAll('#maoz, .notebook video').forEach(video => {
-  function resume() {
-    if (video.paused && !document.hidden) video.play().catch(() => {});
-  }
-  video.addEventListener('pause', resume);
-  document.addEventListener('visibilitychange', resume);
-});
+// On phones and tablets the animated images work without native playback controls.
+if (matchMedia('(min-width: 1025px) and (pointer: fine)').matches && !navigator.maxTouchPoints) {
+  document.querySelectorAll('img[data-desktop-video]').forEach(image => {
+    const video = document.createElement('video');
+    video.muted = video.defaultMuted = video.loop = video.playsInline = true;
+    video.disablePictureInPicture = video.disableRemotePlayback = true;
+    video.style.pointerEvents = 'none';
+    video.setAttribute('aria-label', image.alt);
+    video.src = image.dataset.desktopVideo;
+    function fallback() {
+      if (video.isConnected) video.replaceWith(image);
+    }
+    video.addEventListener('playing', () => {
+      video.id = image.id;
+      image.replaceWith(video);
+    }, { once: true });
+    video.addEventListener('error', fallback);
+    function resume() {
+      if (!document.hidden && video.paused) video.play().catch(fallback);
+    }
+    video.addEventListener('pause', resume);
+    document.addEventListener('visibilitychange', resume);
+    resume();
+  });
+}
